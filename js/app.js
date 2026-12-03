@@ -61,7 +61,7 @@
           <aside class="hero-panel" aria-label="Available certificate services">
             <h2>Available certificate services</h2>
             <div class="service-list">
-              ${["Birth certificate", "Income certificate", "Caste certificate", "Old-age pension", "Widow pension", "All services"].map(name =>
+              ${["Birth certificate", "Death certificate", "Income certificate", "Caste certificate", "Old-age pension", "Widow pension", "Marriage certificate", "Proof of residency", "All services"].map(name =>
                 `<a href="#login">${escapeHtml(name)} <span aria-hidden="true">→</span></a>`).join("")}
             </div>
           </aside>
